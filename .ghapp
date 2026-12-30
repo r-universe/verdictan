@@ -1,0 +1,10 @@
+{
+  "id": 199288857,
+  "created_at": "2026-12-30T05:40:44.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["verdictan.r-universe.dev"]
+}
